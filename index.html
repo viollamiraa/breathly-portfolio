@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breathly — UI/UX Case Study</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#18334b;background:#f7fbff;line-height:1.7}
+nav{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 15px #1231}
+.logo{font-size:22px;font-weight:800;color:#087eb8}
+nav a{color:#36536b;text-decoration:none;margin-left:20px;font-size:13px}
+.hero{padding:95px 9%;background:linear-gradient(135deg,#e0f5ff,#f8fcff);min-height:440px}
+.tag{color:#0786bd;font-size:12px;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(48px,8vw,82px);line-height:1.1;margin:20px 0;color:#087eb8}
+.hero p{max-width:580px;color:#496579}
+.btn{display:inline-block;margin-top:25px;background:#087eb8;color:white;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:bold}
+section{padding:75px 9%}
+h2{font-size:32px;margin-bottom:18px;color:#087eb8}
+.sub{color:#708597;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:25px;border-radius:15px;border:1px solid #e1edf5}
+.card h3{color:#087eb8;margin-bottom:10px}
+.number{font-size:30px;font-weight:bold;color:#36a6d0}
+.about{background:white}
+.role{background:#e9f7ff;border-radius:15px;padding:25px;margin-top:25px}
+ul{padding-left:20px}
+li{margin:8px 0}
+.process{border-left:3px solid #5ab6dd;padding-left:22px;margin:25px 0}
+.process h3{color:#087eb8}
+.design{background:#edf8ff}
+.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.screen{background:white;border-radius:12px;padding:20px;text-align:center;border:1px solid #dcecf6}
+.screen span{font-size:30px}
+footer{background:#12344e;color:white;text-align:center;padding:40px 9%}
+footer a{color:#8edcff}
+small{color:#7890a2}
+@media(max-width:600px){
+ nav{padding:15px 5%}
+ nav a{margin-left:8px;font-size:11px}
+ section{padding:55px 6%}
+ .hero{padding:75px 7%}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">Breathly.</div>
+ <div>
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#design">Design</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="tag">UI/UX DESIGN CASE STUDY</div>
+ <h1>BREATHLY.</h1>
+ <h3>Breathe Better, Live Better.</h3>
+ <p>An air quality monitoring application concept designed to help people understand the air around them and make informed daily decisions.</p>
+ <a class="btn" href="https://www.figma.com/design/hEaXRsS8H42NCtD15CcrdV/Hitlab-Project--Group-2-?node-id=0-1&p=f&t=8WdDaiQxUqphcVg5-0" target="_blank">Explore Figma Design ↗</a>
+</header>
+
+<section id="about" class="about">
+ <div class="tag">01 — OVERVIEW</div>
+ <h2>About the Project</h2>
+ <p>Breathly is a mobile application concept that provides accessible air quality information, location-based monitoring, pollution indicators, and health recommendations.</p>
+ <div class="grid" style="margin-top:30px">
+  <div class="card"><small>PROJECT TYPE</small><h3>UI/UX Design</h3></div>
+  <div class="card"><small>TEAM</small><h3>4 Members</h3></div>
+  <div class="card"><small>MY ROLE</small><h3>UI/UX Designer</h3></div>
+  <div class="card"><small>TOOL</small><h3>Figma</h3></div>
+ </div>
+ <div class="role">
+  <h3>My Contribution</h3>
+  <ul>
+   <li>UX Research</li>
+   <li>User Flow Development</li>
+   <li>User Interface Design</li>
+   <li>Interactive Prototyping</li>
+  </ul>
+ </div>
+</section>
+
+<section id="research">
+ <div class="tag">02 — DISCOVER</div>
+ <h2>Understanding Users</h2>
+ <p class="sub">Exploring user needs, behaviors, and challenges related to air quality information.</p>
+ <div class="grid">
+  <div class="card"><h3>User Persona</h3><p>Understanding user characteristics, goals, and frustrations.</p></div>
+  <div class="card"><h3>Affinity Mapping</h3><p>Grouping findings to identify recurring patterns and user needs.</p></div>
+  <div class="card"><h3>Empathy Map</h3><p>Understanding what users think, feel, say, and do.</p></div>
+  <div class="card"><h3>Pain Points</h3><p>Identifying difficulties in accessing and understanding air quality information.</p></div>
+ </div>
+</section>
+
+<section style="background:white">
+ <div class="tag">03 — DEFINE</div>
+ <h2>From Problems to Solutions</h2>
+ <p class="sub">Organizing research findings into meaningful design directions.</p>
+ <div class="grid">
+  <div class="card"><h3>Customer Journey Map</h3><p>Mapping the user's experience throughout the application.</p></div>
+  <div class="card"><h3>Priority Matrix</h3><p>Prioritizing features based on their importance and impact.</p></div>
+  <div class="card"><h3>Solution Mapping</h3><p>Connecting user problems with potential solutions.</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="tag">04 — USER EXPERIENCE</div>
+ <h2>User Flow</h2>
+ <p class="sub">Structuring the navigation and interaction throughout the application.</p>
+ <div class="grid">
+  <div class="card"><div class="number">01</div><h3>Getting Started</h3><p>Splash screen and onboarding.</p></div>
+  <div class="card"><div class="number">02</div><h3>Account Access</h3><p>Login and registration.</p></div>
+  <div class="card"><div class="number">03</div><h3>Location Setup</h3><p>Location permission and selection.</p></div>
+  <div class="card"><div class="number">04</div><h3>Explore</h3><p>Homepage, maps, and air quality details.</p></div>
+  <div class="card"><div class="number">05</div><h3>Stay Informed</h3><p>Forecasts, recommendations, and notifications.</p></div>
+ </div>
+</section>
+
+<section class="design" id="design">
+ <div class="tag">05 — VISUAL DESIGN</div>
+ <h2>Interface Design</h2>
+ <p class="sub">A clean and informative interface designed to make environmental data easier to understand.</p>
+ <div class="screens">
+  <div class="screen"><span>🏠</span><h3>Homepage</h3><p>Air quality dashboard</p></div>
+  <div class="screen"><span>🗺️</span><h3>Air Quality Map</h3><p>Location monitoring</p></div>
+  <div class="screen"><span>📍</span><h3>Location</h3><p>Detailed information</p></div>
+  <div class="screen"><span>📊</span><h3>Forecast</h3><p>Predictions and data</p></div>
+  <div class="screen"><span>🔔</span><h3>Notifications</h3><p>Air quality updates</p></div>
+ </div>
+ <div class="role">
+  <h3>Visual Direction</h3>
+  <p>Blue and white form the primary visual direction, supported by clear typography, consistent components, and structured information hierarchy.</p>
+ </div>
+</section>
+
+<section>
+ <div class="tag">06 — PROTOTYPING</div>
+ <h2>Bringing the Design to Life</h2>
+ <p>Interactive prototyping connects the application screens and demonstrates the intended navigation and user interactions.</p>
+ <a class="btn" href="https://www.figma.com/design/hEaXRsS8H42NCtD15CcrdV/Hitlab-Project--Group-2-?node-id=0-1&p=f&t=8WdDaiQxUqphcVg5-0" target="_blank">View Figma Project ↗</a>
+</section>
+
+<section class="about">
+ <div class="tag">07 — REFLECTION</div>
+ <h2>What I Learned</h2>
+ <p>Working on Breathly strengthened my understanding of the UI/UX design process, from researching user needs and organizing information to developing user flows, designing interfaces, and creating interactive prototypes.</p>
+ <div class="role">
+  <h3>Project Outcome</h3>
+  <p>A collaborative mobile application design concept supported by UX research, user flow, wireframes, interface designs, and prototyping.</p>
+ </div>
+</section>
+
+<footer>
+ <h2 style="color:white">Thank You.</h2>
+ <p>Breathly — Breathe Better, Live Better.</p>
+ <p style="margin-top:15px"><a href="https://www.figma.com/design/hEaXRsS8H42NCtD15CcrdV/Hitlab-Project--Group-2-?node-id=0-1&p=f&t=8WdDaiQxUqphcVg5-0" target="_blank">Explore the Figma Project</a></p>
+ <small style="display:block;margin-top:20px;color:#b6d4e6">UI/UX Design Portfolio · HITLAB 26.2</small>
+</footer>
+
+</body>
+</html>
